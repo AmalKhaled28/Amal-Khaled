@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Amal Khaled 
-🎓 **Data Scientist | Machine Learning | Data Analytics**  
+🎓 **Data Scientist | Machine Learning Engineer | Data Analyst**  
 📍 Alexandria, Egypt  
 
 📫 (+20) 106 236 6865 | [Gmail](amalkhaled.work@gmail.com) | [LinkedIn](https://www.linkedin.com/in/amal-khaled-634655254) | [Kaggle](https://www.kaggle.com/amalkhaledelwan)  
